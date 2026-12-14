@@ -84,6 +84,9 @@ Znajdź w Internecie zdjęcie zwierzęcia i obrysuj go z użyciem narzędzi wekt
 #### ZADANIE 06
 Przygotuj prezentację na temat dowolnego samolotu. Przygotuj co najmniej 5 slajdów odpowiadających rozdziałom (np: informacje ogólne, historia, dane techniczne, osiągi). Do każdego ze slajdów dodaj tytuł. Wszystkie teksty mają jednolite formatowanie (wielkość i styl bloków tekstowych). Dodaj co najmniej 3 zdjęcia oraz co najmniej 1 blueprint z wymiarami. Jeśli twój blueprint nie posiada wymiarów dodaj je samodzielnie.
 
+#### ZADANIE 07
+Przygotuj pismo urzędowe: List do Świętego Mikołaja/Gwiazdki z prośbą o wypasione prezenty. Zastosuj ozdobny tytuł, dodaj element graficzny (kształt) oraz  dodaj miasto i datę w nagłówku (wyrównane do przeciwnych marginesów), oraz dodaj miejsce na podpis.
+
 LINK DO FOLDERU ONEDRIVE:
 https://zdz-my.sharepoint.com/:w:/g/personal/pawel_szczeszek_katowice_zdzkatowice_edu_pl/IQABTyqrs9EqTZdqQSdhOirSAXFs0nDv1gK18HIJqFpnr8s?e=6AJsLD
 
