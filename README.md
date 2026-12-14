@@ -102,3 +102,12 @@ https://www.pexels.com/ | https://unsplash.com | https://pixabay.com
 
 ### ---------License
 [MIT](https://choosealicense.com/licenses/mit/)
+
+
+
+
+
+
+
+
+https://docs.google.com/presentation/d/1vEw6Jijb8_LcIXfSGAU2jv-PXM2peKo0/edit?usp=sharing&ouid=105149271973206730229&rtpof=true&sd=true
