@@ -20,7 +20,7 @@
 18. Z jakich materiałów można drukować w 3D?
 19. Jaki jest najpopularniejszy format plików 3D przeznaczonych do druku 3D?
 20. Jak nazywa się program (typ programu) do przygotowania modeli 3D dla druku i skąd pochodzi jego nazwa?
-21. Czym to jest grafika komputerowa?
+21. Co to jest grafika komputerowa?
 22. Czym różni się grafika rastrowa od Grafiki wektorowej?
 
 ### Multimedia
